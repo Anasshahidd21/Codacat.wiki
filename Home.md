@@ -1,6 +1,6 @@
-Welcome to the CodaCat wiki! This is the perfect place for children to learn about coding with Coda in a simple and fun way! It includes many levels with multiple concepts to teach children to code with Coda the Cat.
+#### Welcome to the CodaCat wiki! This is the perfect place for children to learn about coding with Coda in a simple and fun way! It includes many levels with multiple concepts to teach children to code with Coda the Cat.
 
-There are 4 main concepts that are included in the game:
+### There are 4 main concepts that are included in the game:
 
 ## Inputting and Outputting
 ### Level 1:
@@ -12,6 +12,11 @@ Coda has some clumsy eyes. Make Coda look funny and make his eyes dance by using
 ## If and Else Statements
 Coda is hiding somewhere on the screen. Find where he is based on the volume stuff like that. 
 ## Loop Structures 
+### Level 1: 
 Coda is ready to dance and is looking for the right dance routine. Pick the combination you want of the different dance options to make your own unique dance routine. 
+### Level 2:
+For loop Bubble sort - organize cats in terms of height 
 ## Functions 
-All the cats in the neighbourhood are starving! Feed Coda and his friends by using functions to get to each of the cats. 
+All the cats in the neighbourhood are starving! Feed Coda and his friends by using functions to get to each of the cats.
+## Others
+Flocking - cats from above with tail, torso, and head w/ different patches  
