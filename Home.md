@@ -1,14 +1,14 @@
-Welcome to the CodaCat wiki! This is the perfect place for children to learn about coding with CodaCat in a simple and fun way! It includes many levels with multiple concepts to teach children to code with CodaCat.
+Welcome to the CodaCat wiki! This is the perfect place for children to learn about coding with Coda in a simple and fun way! It includes many levels with multiple concepts to teach children to code with Coda the Cat.
 
-There contains 4 main concepts that are included in the game:
+There are 4 main concepts that are included in the game:
 
 ## Inputting and Outputting
 ### Level 1:
-Coda wants to talk with you! Start your conversation with Coda by saying hello to him! He wants to make new friends! 
+Coda wants to talk with you! Start your conversation with Coda by saying hello to him! He is looking for new friends! 
 ### Level 2: 
 Coda is off the screen! Help him out and make him show himself! Use .show() to make him get on the screen! 
 ### Level 3:
-CodaCat has some clumsy eyes. Make Coda look funny and make his eyes dance by using .lookAt() to make his eyes follow the cursor wherever it goes! Don't forget to make the boolean, spooked, true. A boolean is simply a place where you can put something and it can be either true or false. 
+Coda has some clumsy eyes. Make Coda look funny and make his eyes dance by using .lookAt() to make his eyes follow the cursor wherever it goes! Don't forget to make the boolean, spooked, true. A boolean is simply a place where you can put something and it can be either true or false. 
 ## If and Else Statements
 Coda is hiding somewhere on the screen. Find where he is based on the volume stuff like that. 
 ## Loop Structures 
