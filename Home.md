@@ -10,8 +10,8 @@ Coda is off the screen! Help him out and make him show himself! Use .show() to m
 ### Level 3:
 CodaCat has some clumsy eyes. Make Coda look funny and make his eyes dance by using .lookAt() to make his eyes follow the cursor wherever it goes! Don't forget to make the boolean, spooked, true. A boolean is simply a place where you can put something and it can be either true or false. 
 ## If and Else Statements
-### Coda is hiding somewhere on the screen. Find where he is based on the volume stuff like that. 
+Coda is hiding somewhere on the screen. Find where he is based on the volume stuff like that. 
 ## Loop Structures 
-### Coda is ready to dance and is looking for the right dance routine. Pick the combination you want of the different dance options to make your own unique dance routine. 
+Coda is ready to dance and is looking for the right dance routine. Pick the combination you want of the different dance options to make your own unique dance routine. 
 ## Functions 
-### All the cats in the neighbourhood are starving! Feed Coda and his friends by using functions to get to each of the cats. 
+All the cats in the neighbourhood are starving! Feed Coda and his friends by using functions to get to each of the cats. 
