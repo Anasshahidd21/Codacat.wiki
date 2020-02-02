@@ -1,4 +1,4 @@
-#### Welcome to the CodaCat wiki! This is the perfect place for children to learn about coding with Coda in a simple and fun way! It includes many levels with multiple concepts to help children learn to code from a young age.
+### Welcome to the CodaCat wiki! CodaCat is the perfect place for children to learn about coding with Coda in a simple and fun way! It includes many levels with multiple concepts to help children learn to code from a young age.
 
 ## There are five main concepts that are included in the game each having levels with varying difficulties: 
 ### Inputting and Outputting
@@ -12,11 +12,15 @@ For this task, the player has to create if statements to create a game to find w
 ### Loop Structures 
 The player creates a program with a for loop that chooses the number of cats on each row to be outputted on the screen.
 
-The player has to do a slightly more complicated code which includes a bubble sort. There will be an array of cats of various heights and the job of the player is to order the cats from shortest to tallest from left to right. This will show the cats moving around to be organized and the idea of a bubble sort. 
 ### Arrays 
+Cota will be showing off his dance move and the player's job is to understand the idea of arrays by creating and choosing the order of the dance moves. The dance moves will then be repeated based on the order created by the player. 
 
+The player has to do a slightly more complicated code which includes a bubble sort. There will be an array of cats of various heights and the job of the player is to order the cats from shortest to tallest from left to right. This will show the cats moving around to be organized and the idea of a bubble sort. 
+### Strings
 ### Functions 
+Coda and his friends are hungry for food. The player's job is to create a function that receives the number of cats and gives each of them food to be happy and healthy. 
 ### Others
+Flocking Concept - The cats will be running for food in a certain position on the edge of the screen. All the cats will be trying to eat the food and go in groups, but also do not want to collide into each other. The player has to figure out the mechanism and make it work? not sure how this part works completely. 
 
 
 
