@@ -9,6 +9,8 @@ A small interaction between Coda and the player where the player has to output a
 An assignment that includes positions and the interaction with the cursor and mouse. The player has to code the position of the mouse and this makes the eyes of the cat look in that direction when the mouse key is pressed. 
 ### If and Else Statements
 For this task, the player has to create if statements to create a game to find where Coda is hiding on the screen. The player has to change the volume of a 'meow' that occurs based on the distance away from Coda so that it gets louder as you get closer. 
+
+This assignment will include Coda walking back and forth from left to right on the screen. The player has to create if statements for when Coda reaches the right end of the screen to change directions and walk the opposite way and also do the same when reaching the left end. 
 ### Loop Structures 
 The player creates a program with a for loop that chooses the number of cats on each row to be outputted on the screen.
 
