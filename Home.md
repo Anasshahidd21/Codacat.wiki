@@ -1,6 +1,8 @@
-### Welcome to the CodaCat wiki! CodaCat is the perfect place for children to learn about coding with Coda in a simple and fun way! It includes many levels with multiple concepts to help children learn to code from a young age.
+### Welcome to the CodaCat wiki! 
 
-## There are five main concepts that are included in the game each having levels with varying difficulties: 
+CodaCat is the perfect place for children to learn about coding with Coda in a simple and fun way! It includes many levels with multiple concepts to help children learn to code from a young age.
+
+`Note: There are five main concepts that are included in the game each having levels with varying difficulties: `
 ### Inputting and Outputting
 A task where the player has to make the cat get onto the screen by simply using .show().
 
