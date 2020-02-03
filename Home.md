@@ -4,7 +4,7 @@ CodaCat is the perfect place for children to learn about coding with Coda in a s
 
 `Note: There are five main concepts that are included in the game each having levels with varying difficulties: `
 ### Inputting and Outputting
-A task where the player has to make the cat get onto the screen by simply using .show().
+A task where the player has to make the cat get onto the screen by simply using `.show()`.
 
 A small interaction between Coda and the player where the player has to output a greeting and receives a greeting back from Coda. 
 
